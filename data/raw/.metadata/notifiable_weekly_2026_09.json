@@ -14,21 +14,26 @@
   "lines": 94,
   "hash": {
     "algorithm": "sha256",
-    "value": "4fbbd20095bce8322a54cca608f1b31e22fda98054ca41c7f8e7d279393a2fe0"
+    "value": "3f28055bd0cdbd9a5ea39e4e10ce1fba21c6a4e0fa5ed430e1918ed27086bde1"
   },
   "encoding": "shift_jis",
   "created": "2026-03-05T08:16:32.464457+00:00",
-  "modified": "2026-10-22T08:53:12.584613+00:00",
-  "sources": [],
+  "modified": "2026-12-03T08:52:06.936059+00:00",
+  "sources": [
+    {
+      "title": "Tokyo IDSC",
+      "path": "https://survey.tmiph.metro.tokyo.lg.jp/epidinfo/dlwzensu.do"
+    }
+  ],
   "_fetch": {
-    "source_url": null,
-    "fetch_time_seconds": 0.8708057403564453,
+    "source_url": "https://survey.tmiph.metro.tokyo.lg.jp/epidinfo/dlwzensu.do",
+    "fetch_time_seconds": 0.8284475803375244,
     "force_overwrite": true,
     "save_all_zero": false
   },
   "verification": {
     "status": "verified",
-    "verified_at": "2026-10-22T08:53:12.584942+00:00",
+    "verified_at": "2026-12-03T08:52:06.936242+00:00",
     "method": "automated",
     "checks": {
       "file_size": true,
@@ -49,7 +54,7 @@
     }
   },
   "quality": {
-    "validation_timestamp": "2026-10-22T08:53:12.584949+00:00",
+    "validation_timestamp": "2026-12-03T08:52:06.936247+00:00",
     "validation_status": "completed",
     "issues": []
   }
