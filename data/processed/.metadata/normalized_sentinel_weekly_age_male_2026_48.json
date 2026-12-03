@@ -1,0 +1,39 @@
+{
+  "metadata_version": "1.3.0",
+  "name": "normalized_sentinel_weekly_age_male_2026_48",
+  "filename": "normalized_sentinel_weekly_age_male_2026_48.csv",
+  "path": "processed/normalized_sentinel_weekly_age_male_2026_48.csv",
+  "profile": "tokyo-idsc-processed",
+  "data_type": "sentinel_weekly_age",
+  "temporal": {
+    "year": 2026,
+    "period": 48,
+    "period_type": "weekly"
+  },
+  "bytes": 4323,
+  "lines": 22,
+  "hash": {
+    "algorithm": "sha256",
+    "value": "fd379cb2ea5bfd686f60c8bd1da729f0b92fbe06e7e3b86a7eea339e23a7292f"
+  },
+  "encoding": "utf-8",
+  "created": "2026-12-03T08:16:22.747081+00:00",
+  "modified": "2026-12-03T08:16:22.747081+00:00",
+  "sources": [
+    {
+      "title": "sentinel_weekly_age_2026_48.csv",
+      "path": "raw/sentinel_weekly_age_2026_48.csv"
+    }
+  ],
+  "_process": {
+    "source_name": "sentinel_weekly_age_2026_48",
+    "source_hash": "af3b7c6a88727fff91ee39a25ab25964332f9c5f8404f9f00937be96e50e53ea",
+    "processing_time_seconds": 0.0007984638214111328,
+    "gender": "male"
+  },
+  "quality": {
+    "validation_timestamp": "2026-12-03T08:16:22.747106+00:00",
+    "validation_status": "completed",
+    "issues": []
+  }
+}
