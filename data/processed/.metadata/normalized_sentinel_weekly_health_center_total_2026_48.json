@@ -1,0 +1,39 @@
+{
+  "metadata_version": "1.3.0",
+  "name": "normalized_sentinel_weekly_health_center_total_2026_48",
+  "filename": "normalized_sentinel_weekly_health_center_total_2026_48.csv",
+  "path": "processed/normalized_sentinel_weekly_health_center_total_2026_48.csv",
+  "profile": "tokyo-idsc-processed",
+  "data_type": "sentinel_weekly_health_center",
+  "temporal": {
+    "year": 2026,
+    "period": 48,
+    "period_type": "weekly"
+  },
+  "bytes": 5421,
+  "lines": 33,
+  "hash": {
+    "algorithm": "sha256",
+    "value": "a4d2daadec77ce3483d55230dbbb08e08365f29ffd37ea1deefe154ce2fe6a44"
+  },
+  "encoding": "utf-8",
+  "created": "2026-12-03T08:16:22.754591+00:00",
+  "modified": "2026-12-03T08:16:22.754591+00:00",
+  "sources": [
+    {
+      "title": "sentinel_weekly_health_center_2026_48.csv",
+      "path": "raw/sentinel_weekly_health_center_2026_48.csv"
+    }
+  ],
+  "_process": {
+    "source_name": "sentinel_weekly_health_center_2026_48",
+    "source_hash": "ec267d67f92c3cf437676fd31fbea818b7ebecbc1a47aed07cdfb43c8cd0e7cb",
+    "processing_time_seconds": 0.0008337497711181641,
+    "gender": "total"
+  },
+  "quality": {
+    "validation_timestamp": "2026-12-03T08:16:22.754598+00:00",
+    "validation_status": "completed",
+    "issues": []
+  }
+}
