@@ -18,7 +18,7 @@
   },
   "encoding": "utf-8",
   "created": "2026-11-10T08:13:09.791505+00:00",
-  "modified": "2026-11-12T08:42:42.209296+00:00",
+  "modified": "2026-12-10T08:51:09.147784+00:00",
   "sources": [
     {
       "title": "sentinel_monthly_medical_district_2026_10.csv",
@@ -27,12 +27,12 @@
   ],
   "_process": {
     "source_name": "sentinel_monthly_medical_district_2026_10",
-    "source_hash": "aec20f016bccd97cd966c409b734f42e9706e68028dce8b2fafa5f4c11676f7b",
-    "processing_time_seconds": 0.0006453990936279297,
+    "source_hash": "57d0f2fe04e5f1907c0f082ac030e73a03fcf759922eeceff50c02fe42c01032",
+    "processing_time_seconds": 0.0008471012115478516,
     "gender": "female"
   },
   "quality": {
-    "validation_timestamp": "2026-11-12T08:42:42.209303+00:00",
+    "validation_timestamp": "2026-12-10T08:51:09.147795+00:00",
     "validation_status": "completed",
     "issues": []
   }

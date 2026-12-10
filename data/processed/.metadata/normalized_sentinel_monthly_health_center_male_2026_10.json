@@ -14,11 +14,11 @@
   "lines": 33,
   "hash": {
     "algorithm": "sha256",
-    "value": "eb03d03ab23fa685724f9a7d45b1245eda9f1213af5b43c8ef3ba8394fffb970"
+    "value": "2fb99950a48c2d30b1b20e10094b270d184b36ddabf35ef181091c222bcbf3f1"
   },
   "encoding": "utf-8",
   "created": "2026-11-10T08:13:09.785942+00:00",
-  "modified": "2026-11-12T08:42:42.203931+00:00",
+  "modified": "2026-12-10T08:51:09.141005+00:00",
   "sources": [
     {
       "title": "sentinel_monthly_health_center_2026_10.csv",
@@ -27,12 +27,12 @@
   ],
   "_process": {
     "source_name": "sentinel_monthly_health_center_2026_10",
-    "source_hash": "f1c1f0cfcf1436a0ebd930b8a2e17d3ae0aa81acf51cf44d686925389148a13e",
-    "processing_time_seconds": 0.0007262229919433594,
+    "source_hash": "1914353505c4a723319ae49bbb5be8adfc2e3078fe97110f081a13106ef3449a",
+    "processing_time_seconds": 0.0010974407196044922,
     "gender": "male"
   },
   "quality": {
-    "validation_timestamp": "2026-11-12T08:42:42.203937+00:00",
+    "validation_timestamp": "2026-12-10T08:51:09.141016+00:00",
     "validation_status": "completed",
     "issues": []
   }

@@ -14,11 +14,11 @@
   "lines": 123,
   "hash": {
     "algorithm": "sha256",
-    "value": "f1c1f0cfcf1436a0ebd930b8a2e17d3ae0aa81acf51cf44d686925389148a13e"
+    "value": "1914353505c4a723319ae49bbb5be8adfc2e3078fe97110f081a13106ef3449a"
   },
   "encoding": "shift_jis",
   "created": "2026-11-10T08:13:01.412736+00:00",
-  "modified": "2026-11-12T08:41:13.126356+00:00",
+  "modified": "2026-12-10T08:49:31.981710+00:00",
   "sources": [
     {
       "title": "Tokyo IDSC",
@@ -27,13 +27,13 @@
   ],
   "_fetch": {
     "source_url": "https://survey.tmiph.metro.tokyo.lg.jp/epidinfo/dlmhc.do",
-    "fetch_time_seconds": 1.5800633430480957,
+    "fetch_time_seconds": 0.7720048427581787,
     "force_overwrite": true,
     "save_all_zero": false
   },
   "verification": {
     "status": "verified",
-    "verified_at": "2026-11-12T08:41:13.126523+00:00",
+    "verified_at": "2026-12-10T08:49:31.982028+00:00",
     "method": "automated",
     "checks": {
       "file_size": true,
@@ -55,7 +55,7 @@
     }
   },
   "quality": {
-    "validation_timestamp": "2026-11-12T08:41:13.126527+00:00",
+    "validation_timestamp": "2026-12-10T08:49:31.982035+00:00",
     "validation_status": "completed",
     "issues": []
   }

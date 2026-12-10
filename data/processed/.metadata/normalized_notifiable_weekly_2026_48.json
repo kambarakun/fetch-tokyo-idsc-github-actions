@@ -14,11 +14,11 @@
   "lines": 90,
   "hash": {
     "algorithm": "sha256",
-    "value": "d9432167f039ccb931b08048b87410dd46b968827eb91894d9c9ffb1c2e531be"
+    "value": "fc4a666bf85a119aeb067e50d24258efdd783c0c3f2ee5b285dbf783ec504d81"
   },
   "encoding": "utf-8",
   "created": "2026-12-03T08:16:22.745680+00:00",
-  "modified": "2026-12-03T08:16:22.745680+00:00",
+  "modified": "2026-12-10T08:51:09.133157+00:00",
   "sources": [
     {
       "title": "notifiable_weekly_2026_48.csv",
@@ -27,12 +27,12 @@
   ],
   "_process": {
     "source_name": "notifiable_weekly_2026_48",
-    "source_hash": "11f5d16512b09f21e889c09d10413983c93f1b9bd5ab390b98dafe4347dc95f8",
-    "processing_time_seconds": 0.00010347366333007812,
+    "source_hash": "d77563578fe688c52b50c5c850316e12eef7223f82f3c7d08b534726dadc8376",
+    "processing_time_seconds": 0.00028014183044433594,
     "gender": null
   },
   "quality": {
-    "validation_timestamp": "2026-12-03T08:16:22.745697+00:00",
+    "validation_timestamp": "2026-12-10T08:51:09.133170+00:00",
     "validation_status": "completed",
     "issues": []
   }
