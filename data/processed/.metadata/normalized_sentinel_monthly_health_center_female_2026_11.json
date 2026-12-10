@@ -1,0 +1,39 @@
+{
+  "metadata_version": "1.3.0",
+  "name": "normalized_sentinel_monthly_health_center_female_2026_11",
+  "filename": "normalized_sentinel_monthly_health_center_female_2026_11.csv",
+  "path": "processed/normalized_sentinel_monthly_health_center_female_2026_11.csv",
+  "profile": "tokyo-idsc-processed",
+  "data_type": "sentinel_monthly_health_center",
+  "temporal": {
+    "year": 2026,
+    "period": 11,
+    "period_type": "monthly"
+  },
+  "bytes": 1749,
+  "lines": 33,
+  "hash": {
+    "algorithm": "sha256",
+    "value": "90a06297fb36c45c797fed25d5f05350bbce2fdb1280498f994bb30062ff17b5"
+  },
+  "encoding": "utf-8",
+  "created": "2026-12-10T08:15:07.013635+00:00",
+  "modified": "2026-12-10T08:15:07.013635+00:00",
+  "sources": [
+    {
+      "title": "sentinel_monthly_health_center_2026_11.csv",
+      "path": "raw/sentinel_monthly_health_center_2026_11.csv"
+    }
+  ],
+  "_process": {
+    "source_name": "sentinel_monthly_health_center_2026_11",
+    "source_hash": "a558f98cd3d95e7e1675a0287242089013385cc932c4562fb876d6c037f7d783",
+    "processing_time_seconds": 0.0005540847778320312,
+    "gender": "female"
+  },
+  "quality": {
+    "validation_timestamp": "2026-12-10T08:15:07.013644+00:00",
+    "validation_status": "completed",
+    "issues": []
+  }
+}
