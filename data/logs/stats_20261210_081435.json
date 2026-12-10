@@ -1,0 +1,12 @@
+{
+  "total_files": 18,
+  "successful": 9,
+  "failed": 0,
+  "skipped": 9,
+  "new_files": 9,
+  "updated_files": 0,
+  "unchanged_files": 0,
+  "errors": [],
+  "start_time": "2026-12-10T08:14:39.893153+00:00",
+  "end_time": "2026-12-10T08:15:06.866513+00:00"
+}

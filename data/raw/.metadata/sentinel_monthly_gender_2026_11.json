@@ -1,0 +1,62 @@
+{
+  "metadata_version": "1.3.0",
+  "name": "sentinel_monthly_gender_2026_11",
+  "filename": "sentinel_monthly_gender_2026_11.csv",
+  "path": "sentinel_monthly_gender_2026_11.csv",
+  "profile": "tokyo-idsc-raw",
+  "data_type": "sentinel_monthly_gender",
+  "temporal": {
+    "year": 2026,
+    "period": 11,
+    "period_type": "monthly"
+  },
+  "bytes": 466,
+  "lines": 13,
+  "hash": {
+    "algorithm": "sha256",
+    "value": "2fc7aadb0681a0bd1b8702509d767b7e03640a97db6145ec44ffb2f8206112f6"
+  },
+  "encoding": "shift_jis",
+  "created": "2026-12-10T08:14:52.056673+00:00",
+  "modified": "2026-12-10T08:14:52.056673+00:00",
+  "sources": [
+    {
+      "title": "Tokyo IDSC",
+      "path": "https://survey.tmiph.metro.tokyo.lg.jp/epidinfo/dlmgender.do"
+    }
+  ],
+  "_fetch": {
+    "source_url": "https://survey.tmiph.metro.tokyo.lg.jp/epidinfo/dlmgender.do",
+    "fetch_time_seconds": 0.9053699970245361,
+    "force_overwrite": false,
+    "save_all_zero": false
+  },
+  "verification": {
+    "status": "verified",
+    "verified_at": "2026-12-10T08:14:52.056825+00:00",
+    "method": "automated",
+    "checks": {
+      "file_size": true,
+      "encoding": true,
+      "csv_format": true,
+      "path_safety": true
+    },
+    "errors": [],
+    "warnings": [
+      "[csv_format] Inconsistent column count"
+    ],
+    "details": {
+      "column_counts": [
+        0,
+        1,
+        2,
+        5
+      ]
+    }
+  },
+  "quality": {
+    "validation_timestamp": "2026-12-10T08:14:52.056833+00:00",
+    "validation_status": "completed",
+    "issues": []
+  }
+}

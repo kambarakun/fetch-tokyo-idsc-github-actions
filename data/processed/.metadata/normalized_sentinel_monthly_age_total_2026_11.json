@@ -1,0 +1,39 @@
+{
+  "metadata_version": "1.3.0",
+  "name": "normalized_sentinel_monthly_age_total_2026_11",
+  "filename": "normalized_sentinel_monthly_age_total_2026_11.csv",
+  "path": "processed/normalized_sentinel_monthly_age_total_2026_11.csv",
+  "profile": "tokyo-idsc-processed",
+  "data_type": "sentinel_monthly_age",
+  "temporal": {
+    "year": 2026,
+    "period": 11,
+    "period_type": "monthly"
+  },
+  "bytes": 950,
+  "lines": 18,
+  "hash": {
+    "algorithm": "sha256",
+    "value": "5a051e38d90d60874cfc61742a1593b9f4c7b953ed9071d208c3d3264c41a022"
+  },
+  "encoding": "utf-8",
+  "created": "2026-12-10T08:15:07.010286+00:00",
+  "modified": "2026-12-10T08:15:07.010286+00:00",
+  "sources": [
+    {
+      "title": "sentinel_monthly_age_2026_11.csv",
+      "path": "raw/sentinel_monthly_age_2026_11.csv"
+    }
+  ],
+  "_process": {
+    "source_name": "sentinel_monthly_age_2026_11",
+    "source_hash": "a735b4892dc881d3c886cde0b1ac9932c0f1aad557b090f42c95aed05457306a",
+    "processing_time_seconds": 0.0005323886871337891,
+    "gender": "total"
+  },
+  "quality": {
+    "validation_timestamp": "2026-12-10T08:15:07.010293+00:00",
+    "validation_status": "completed",
+    "issues": []
+  }
+}
