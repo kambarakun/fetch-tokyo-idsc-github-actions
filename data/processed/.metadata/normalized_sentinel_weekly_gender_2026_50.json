@@ -1,0 +1,39 @@
+{
+  "metadata_version": "1.3.0",
+  "name": "normalized_sentinel_weekly_gender_2026_50",
+  "filename": "normalized_sentinel_weekly_gender_2026_50.csv",
+  "path": "processed/normalized_sentinel_weekly_gender_2026_50.csv",
+  "profile": "tokyo-idsc-processed",
+  "data_type": "sentinel_weekly_gender",
+  "temporal": {
+    "year": 2026,
+    "period": 50,
+    "period_type": "weekly"
+  },
+  "bytes": 1174,
+  "lines": 25,
+  "hash": {
+    "algorithm": "sha256",
+    "value": "03d0cc316f255f598e0ac2060c05538cbfc4b60f8374ca6cc4fc5712f143f61e"
+  },
+  "encoding": "utf-8",
+  "created": "2026-12-17T08:11:36.173412+00:00",
+  "modified": "2026-12-17T08:11:36.173412+00:00",
+  "sources": [
+    {
+      "title": "sentinel_weekly_gender_2026_50.csv",
+      "path": "raw/sentinel_weekly_gender_2026_50.csv"
+    }
+  ],
+  "_process": {
+    "source_name": "sentinel_weekly_gender_2026_50",
+    "source_hash": "8e212a132a54c27aa57639f195b56dab256a3fa6178e6b5c574341daccc68649",
+    "processing_time_seconds": 6.0558319091796875e-05,
+    "gender": null
+  },
+  "quality": {
+    "validation_timestamp": "2026-12-17T08:11:36.173421+00:00",
+    "validation_status": "completed",
+    "issues": []
+  }
+}
