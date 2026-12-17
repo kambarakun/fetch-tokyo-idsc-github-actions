@@ -10,15 +10,15 @@
     "period": 46,
     "period_type": "weekly"
   },
-  "bytes": 5422,
+  "bytes": 5421,
   "lines": 33,
   "hash": {
     "algorithm": "sha256",
-    "value": "cecf3e3d71e03d4d9e23175a78c4dddbf59004c1589f0d06b1dddcdd100df819"
+    "value": "2dc6ccfb35152b2ab114efac94dab4d60f651a0efcc76d88e406116bc805a62b"
   },
   "encoding": "utf-8",
   "created": "2026-11-19T08:12:51.768320+00:00",
-  "modified": "2026-11-19T08:12:51.768320+00:00",
+  "modified": "2026-12-17T08:43:07.477407+00:00",
   "sources": [
     {
       "title": "sentinel_weekly_health_center_2026_46.csv",
@@ -27,12 +27,12 @@
   ],
   "_process": {
     "source_name": "sentinel_weekly_health_center_2026_46",
-    "source_hash": "7337f7776d7b19006fba76007f93dd75d391a04aeb2bc31e7bd82379150236cb",
-    "processing_time_seconds": 0.0009527206420898438,
+    "source_hash": "6b2fb6167be4e01b5df3aa524e1629ca03f146900f3b7e28c22a07451540bb81",
+    "processing_time_seconds": 0.0007700920104980469,
     "gender": "total"
   },
   "quality": {
-    "validation_timestamp": "2026-11-19T08:12:51.768329+00:00",
+    "validation_timestamp": "2026-12-17T08:43:07.477414+00:00",
     "validation_status": "completed",
     "issues": []
   }

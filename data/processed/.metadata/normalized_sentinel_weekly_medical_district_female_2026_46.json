@@ -14,11 +14,11 @@
   "lines": 15,
   "hash": {
     "algorithm": "sha256",
-    "value": "2a8c5d29a79b5a8a5047115365254d130b4497a40649eb4efd626c48a6ddb315"
+    "value": "e80cb060c9714db9bfd34a2aac2d751f12f79b547e9f4e12d93fae3fde0392dc"
   },
   "encoding": "utf-8",
   "created": "2026-11-19T08:12:51.772975+00:00",
-  "modified": "2026-11-19T08:12:51.772975+00:00",
+  "modified": "2026-12-17T08:43:07.485342+00:00",
   "sources": [
     {
       "title": "sentinel_weekly_medical_district_2026_46.csv",
@@ -27,12 +27,12 @@
   ],
   "_process": {
     "source_name": "sentinel_weekly_medical_district_2026_46",
-    "source_hash": "079e2ba0cb311cf4ae20740fac57e85cc00b0911b2d4e17602f9204e83f9247a",
-    "processing_time_seconds": 0.0006070137023925781,
+    "source_hash": "ccbd3ddb627bb2873f5c29d2f327e234b28075bfead59b6e4893ba6b0d01458c",
+    "processing_time_seconds": 0.0006079673767089844,
     "gender": "female"
   },
   "quality": {
-    "validation_timestamp": "2026-11-19T08:12:51.772983+00:00",
+    "validation_timestamp": "2026-12-17T08:43:07.485352+00:00",
     "validation_status": "completed",
     "issues": [
       {

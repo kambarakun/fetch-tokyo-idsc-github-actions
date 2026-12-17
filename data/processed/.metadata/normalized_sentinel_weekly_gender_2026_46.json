@@ -14,11 +14,11 @@
   "lines": 25,
   "hash": {
     "algorithm": "sha256",
-    "value": "46bd114fa8675e53cdcb346d0ef9b3a07b292b6f7ab90979f725b56e5b5a08b2"
+    "value": "ae0db952f5d6fca6cba232e25ee9a65b6adfef78b86e30a993796a190c493845"
   },
   "encoding": "utf-8",
   "created": "2026-11-19T08:12:51.763915+00:00",
-  "modified": "2026-11-19T08:12:51.763915+00:00",
+  "modified": "2026-12-17T08:43:07.473397+00:00",
   "sources": [
     {
       "title": "sentinel_weekly_gender_2026_46.csv",
@@ -27,12 +27,12 @@
   ],
   "_process": {
     "source_name": "sentinel_weekly_gender_2026_46",
-    "source_hash": "62489e6e58fa16ef94b131dbb71a3c943bb6ffee0980c88f6b7084b24641918e",
-    "processing_time_seconds": 0.00010514259338378906,
+    "source_hash": "5d44247c21cce3812e50e7357065ed0312454cb328649f1b037d74e5483fa7c1",
+    "processing_time_seconds": 8.130073547363281e-05,
     "gender": null
   },
   "quality": {
-    "validation_timestamp": "2026-11-19T08:12:51.763924+00:00",
+    "validation_timestamp": "2026-12-17T08:43:07.473405+00:00",
     "validation_status": "completed",
     "issues": []
   }
