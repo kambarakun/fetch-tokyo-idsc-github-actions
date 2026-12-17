@@ -14,11 +14,11 @@
   "lines": 30,
   "hash": {
     "algorithm": "sha256",
-    "value": "62489e6e58fa16ef94b131dbb71a3c943bb6ffee0980c88f6b7084b24641918e"
+    "value": "5d44247c21cce3812e50e7357065ed0312454cb328649f1b037d74e5483fa7c1"
   },
   "encoding": "shift_jis",
   "created": "2026-11-19T08:12:31.421664+00:00",
-  "modified": "2026-11-19T08:12:31.421664+00:00",
+  "modified": "2026-12-17T08:36:38.610775+00:00",
   "sources": [
     {
       "title": "Tokyo IDSC",
@@ -27,13 +27,13 @@
   ],
   "_fetch": {
     "source_url": "https://survey.tmiph.metro.tokyo.lg.jp/epidinfo/dlwgender.do",
-    "fetch_time_seconds": 0.7353389263153076,
-    "force_overwrite": false,
+    "fetch_time_seconds": 0.9524350166320801,
+    "force_overwrite": true,
     "save_all_zero": false
   },
   "verification": {
     "status": "verified",
-    "verified_at": "2026-11-19T08:12:31.421847+00:00",
+    "verified_at": "2026-12-17T08:36:38.610897+00:00",
     "method": "automated",
     "checks": {
       "file_size": true,
@@ -55,7 +55,7 @@
     }
   },
   "quality": {
-    "validation_timestamp": "2026-11-19T08:12:31.421856+00:00",
+    "validation_timestamp": "2026-12-17T08:36:38.610903+00:00",
     "validation_status": "completed",
     "issues": []
   }

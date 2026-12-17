@@ -14,11 +14,11 @@
   "lines": 99,
   "hash": {
     "algorithm": "sha256",
-    "value": "eed5686b821a432311f94848643196de2f97e8edd4f68e441b24b952f97b6bf6"
+    "value": "ef9a4eea262ca042aefe009b7388adb349f2d488eb1998536203a17ba8ca5254"
   },
   "encoding": "shift_jis",
   "created": "2026-12-10T08:14:43.067272+00:00",
-  "modified": "2026-12-10T08:14:43.067272+00:00",
+  "modified": "2026-12-17T08:37:59.702381+00:00",
   "sources": [
     {
       "title": "Tokyo IDSC",
@@ -27,13 +27,13 @@
   ],
   "_fetch": {
     "source_url": "https://survey.tmiph.metro.tokyo.lg.jp/epidinfo/dlwage.do",
-    "fetch_time_seconds": 0.8763527870178223,
-    "force_overwrite": false,
+    "fetch_time_seconds": 0.7281773090362549,
+    "force_overwrite": true,
     "save_all_zero": false
   },
   "verification": {
     "status": "verified",
-    "verified_at": "2026-12-10T08:14:43.067628+00:00",
+    "verified_at": "2026-12-17T08:37:59.702604+00:00",
     "method": "automated",
     "checks": {
       "file_size": true,
@@ -55,7 +55,7 @@
     }
   },
   "quality": {
-    "validation_timestamp": "2026-12-10T08:14:43.067635+00:00",
+    "validation_timestamp": "2026-12-17T08:37:59.702608+00:00",
     "validation_status": "completed",
     "issues": []
   }
