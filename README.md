@@ -19,10 +19,10 @@
 
 | 項目 | 値 |
 |------|-----|
-| **最新週次データ** | 2026年第50週 |
+| **最新週次データ** | 2026年第51週 |
 | **最新月次データ** | 2026年11月 |
-| **最新データ取得日時** | 2026-12-17 17:43 JST |
-| **最終データ更新日時** | 2026-12-17 17:43 JST |
+| **最新データ取得日時** | 2026-12-24 17:11 JST |
+| **最終データ更新日時** | 2026-12-24 17:11 JST |
 
 > 📝 **日時の説明**
 > - **最新データ取得日時**: データ取得処理が最後に実行された日時 (毎日自動実行)
@@ -81,10 +81,10 @@
 
 | 項目 | 値 |
 |------|-----|
-| **総データ件数** | 8,293件 |
-| **週次データ期間** | 2000年第1週 - 2026年第50週 |
+| **総データ件数** | 8,298件 |
+| **週次データ期間** | 2000年第1週 - 2026年第51週 |
 | **月次データ期間** | 2000年1月 - 2026年11月 |
-| **収集週数** | 1,406週 |
+| **収集週数** | 1,407週 |
 | **収集月数** | 323ヶ月 |
 | **データ種別数** | 9種類 |
 
@@ -92,11 +92,11 @@
 
 | データ種別 | 件数 | データ期間 | 欠損 |
 |-----------|------|-----------|------|
-| 全数週次 | 1,406件 | 2000年第1週-2026年第50週 | なし |
-| 定点週次・年齢群 | 1,406件 | 2000年第1週-2026年第50週 | なし |
-| 定点週次・保健所別 | 1,406件 | 2000年第1週-2026年第50週 | なし |
-| 定点週次・性別 | 1,393件 | 2000年第14週-2026年第50週 | なし |
-| 定点週次・医療圏別 | 1,393件 | 2000年第14週-2026年第50週 | なし |
+| 全数週次 | 1,407件 | 2000年第1週-2026年第51週 | なし |
+| 定点週次・年齢群 | 1,407件 | 2000年第1週-2026年第51週 | なし |
+| 定点週次・保健所別 | 1,407件 | 2000年第1週-2026年第51週 | なし |
+| 定点週次・性別 | 1,394件 | 2000年第14週-2026年第51週 | なし |
+| 定点週次・医療圏別 | 1,394件 | 2000年第14週-2026年第51週 | なし |
 | 定点月次・年齢群 | 323件 | 2000年1月-2026年11月 | なし |
 | 定点月次・保健所別 | 323件 | 2000年1月-2026年11月 | なし |
 | 定点月次・医療圏別 | 323件 | 2000年1月-2026年11月 | なし |
@@ -106,14 +106,19 @@
 
 #### 📁 生データ (raw) の検証
 
-##### ⚠️ 警告 (8293件)
+##### ⚠️ 警告 (8298件)
 
 > 💡 CSVファイル内で行ごとにカラム数が異なります。東京都IDSCの元データには注釈行や集計期間情報が含まれているため発生します。
 
 <details>
-<summary><strong>[csv_format] Inconsistent column count</strong> (8293件)</summary>
+<summary><strong>[csv_format] Inconsistent column count</strong> (8298件)</summary>
 
 ```text
+notifiable_weekly_2026_51.csv
+sentinel_weekly_age_2026_51.csv
+sentinel_weekly_gender_2026_51.csv
+sentinel_weekly_health_center_2026_51.csv
+sentinel_weekly_medical_district_2026_51.csv
 notifiable_weekly_2026_50.csv
 sentinel_weekly_age_2026_50.csv
 sentinel_weekly_gender_2026_50.csv
@@ -159,12 +164,7 @@ sentinel_weekly_age_2026_42.csv
 sentinel_weekly_gender_2026_42.csv
 sentinel_weekly_health_center_2026_42.csv
 sentinel_weekly_medical_district_2026_42.csv
-notifiable_weekly_2026_41.csv
-sentinel_weekly_age_2026_41.csv
-sentinel_weekly_gender_2026_41.csv
-sentinel_weekly_health_center_2026_41.csv
-sentinel_weekly_medical_district_2026_41.csv
-... 他8243件
+... 他8248件
 ```
 
 </details>
@@ -172,14 +172,15 @@ sentinel_weekly_medical_district_2026_41.csv
 
 #### 📊 処理済みデータ (processed) の品質チェック
 
-##### 🔍 データ品質の問題 (1041件)
+##### 🔍 データ品質の問題 (1042件)
 
 > 🔍 性別データの合計値検証で不整合が検出されました。男性+女性の合計が、元データの男女合計値と一致しません。
 
 <details>
-<summary><strong>gender_sum_consistency</strong> (1041ファイル, 不整合: 12046件)</summary>
+<summary><strong>gender_sum_consistency</strong> (1042ファイル, 不整合: 12060件)</summary>
 
 ```text
+sentinel_weekly_medical_district_2026_51.csv (不整合: 14件)
 sentinel_weekly_medical_district_2026_50.csv (不整合: 12件)
 sentinel_weekly_medical_district_2026_49.csv (不整合: 14件)
 sentinel_weekly_medical_district_2026_48.csv (不整合: 13件)
@@ -229,8 +230,7 @@ sentinel_weekly_medical_district_2026_05.csv (不整合: 14件)
 sentinel_weekly_medical_district_2026_04.csv (不整合: 12件)
 sentinel_weekly_medical_district_2026_03.csv (不整合: 14件)
 sentinel_weekly_medical_district_2026_02.csv (不整合: 11件)
-sentinel_weekly_medical_district_2026_01.csv (不整合: 12件)
-... 他991ファイル
+... 他992ファイル
 ```
 
 </details>
