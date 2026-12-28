@@ -141,7 +141,7 @@ repos:
   # Markdownファイルのフォーマット
   # mirrors-prettier (pre-commit 公式) は 2024 年にアーカイブされたため後継の rbubley/mirrors-prettier を使用
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: c035d5c3fc2ce295b961030061d09de67d9203dc # v3.10.1
+    rev: 95bfc3e4fe1aaeb838617a6f0c949684b2b84e91 # v3.10.3
     hooks:
       - id: prettier
         name: Markdown/YAML/JSONのフォーマット
